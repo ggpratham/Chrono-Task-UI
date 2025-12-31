@@ -1,0 +1,168 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Noto Sans", sans-serif;
+}
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+.left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 20px;
+  img {
+    height: 40px;
+  }
+}
+.features {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  p {
+    cursor: pointer;
+  }
+}
+.buttons {
+  display: flex;
+  gap: 20px;
+  button {
+    background: transparent;
+  }
+}
+.demo {
+  border: 0.1px solid gray;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.demo:hover {
+  background-color: azure;
+}
+.sign {
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 40px;
+  min-height: 90vh;
+  background: url(assets/background.png);
+  padding: 5px;
+  border-radius: 25px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  button {
+    color: white;
+    font-weight: bold;
+    background-color: rgb(111, 111, 218);
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: blue;
+  }
+}
+.main-content img {
+  /* text-shadow: 10px solid gray; */
+  border: none;
+  height: 20vh;
+}
+.text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  h1 {
+    font-size: 8vh;
+  }
+  h2 {
+    font-size: 5vh;
+    color: rgb(155, 154, 154);
+  }
+}
+@media (max-width: 600px) {
+  .features {
+    display: none;
+  }
+  .demo {
+    display: none;
+  }
+  nav {
+    h1 {
+      font-size: large;
+    }
+
+    .sign {
+      background-color: rgb(94, 197, 94);
+      padding:10px 15px;
+      color: white;
+      font-weight: 600;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .sign:hover {
+        background-color: greenyellow;
+    }
+  }
+  .main-content {
+    background-image: url(assets/background.png);
+    background-position: center;
+    background-size:initial;
+  }
+}
+@media(min-width:601px ) and (max-width:768px) {
+    .features {
+    display: none;
+  }
+  nav {
+    h1 {
+      font-size: large;
+    }
+}
+.sign {
+      background-color: rgb(94, 197, 94);
+      padding:10px 15px;
+      color: black;
+      font-weight: 600;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .sign:hover {
+        background-color: greenyellow;
+    }
+    .main-content {
+        background-size: initial;
+    }
+}
+@media(min-width:769px ) and (max-width:1023px) {
+   
+  nav {
+    h1 {
+      font-size:large;
+    }
+}
+.sign {
+    display: none;
+}
+    .main-content {
+        background-size: initial;
+    }
+}
